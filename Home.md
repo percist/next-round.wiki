@@ -26,4 +26,4 @@ API routes that return JSON and that will be used by the frontend routes for acc
 
 Routes that return an HTML page that the user can interact with
 
-![Demo](https://www.dropbox.com/s/au7mhzgtbt3teex/Next-Round-Demo.gif?raw=1)
+![Demo](https://dl.dropboxusercontent.com/s/au7mhzgtbt3teex/Next-Round-Demo.gif?raw=1)
