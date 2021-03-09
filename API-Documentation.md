@@ -1,113 +1,106 @@
 # User-facing routes
 
-## `/login`
-
-Log In Page
-
-### API Routes Used
-
-* `POST /api/session`
-
 ## `/signup`
 
-Sign Up Page
+### Sign Up Form Page
 
-### API Routes Used
-
-* `GET /api/signup/{1-10}`
-* `POST /api/users`
-* `POST /api/sites`
+***
 
 ## `/` {User toggle}
 
-Authentication required to access
+### Home Page Container
 
-Navigation bar, Post Feed, Posts by friends, Recent rounds purchased, Rounds unredeemed, Purchase Round button
+### Routes Used (unvalidated)
+* `POST /login`
+* `POST /signup`
 
-### API Routes Used
+### API Routes Used (validated)
+* `GET /api/rounds/buddies/:id`
+* `GET /api/rounds/user/total`
+* `GET /api/sites/user`
+* `GET /api/users/:id`
+* `GET /api/rounds/:id/comments`
+* `GET /api/users/:id/buddies`
 
-* `GET /api/session/user`
-* `GET /api/sesssion/user`
-* `GET /api/rounds/user/:id/onme`
-* `GET /api/rounds/user/:id`
-* `GET /api/user/:id/buddies`
-* `GET /api/rounds/create`
-* `POST /api/rounds/`
-* `POST /api/rounds/:id/comment`
-* `POST /api/rounds/:id/like`
-* `GET /api/rounds/:id`
+***
 
-## `/` {Owner toggle}
+### `/users/:id`
 
-Authentication as owner required to access
-
-Navigation bar, Analytics dashboard, link to claim funds, link to business site, Toggle to Owner's User site
-
-* `GET /api/session/user`
-* `GET /api/rounds/site/:id`
-* `GET /api/payments/site/:id`
-* Dashboard will include multiple api routes to retrieve data analytics based on date - TBD
-
-## `/users/:id` User Profile (Non-Owner User)
-
-Authentication required
-
-Navigation bar, Site Feed with rounds at each site and rating, sidebar to toggle site feed, Buddies list with buddies and their last round, rounds I've recent sent, Purchase Round button
-
-* `GET /api/session/user`
-* `GET /api/rounds/create`
-* `GET /api/user/:id/buddies`
-* `GET /api/users/:id/rounds`
-* `GET /api/users/:id/sites`
-* `GET /api/users/:id/sites/rounds`
-* `GET /api/users/:id/rounds/items`
-* `GET /api/users/:id/rounds/recent`
-* `GET /api/users/:id/rounds/comments`
-* `GET /api/users/:id/rounds/reviews`
-* `GET /api/users/:id/comments`
-* `GET /api/users/:id/ratings`
-* `GET /api/rounds/:id`
-* `POST /api/rounds/:id/review`
-* `GET /api/users/:id/rounds/:id`
-* `POST /api/sites/:id/items/favorite`
-
-## `/sites/:id`
-
-Authentication not required to access
-
-Navigation bar, Site Search Bar, Sites feed with site cards, google maps api
+## User Page
 
 ### API Routes Used
+* `GET /api/users/:id`
+* `GET /api/rounds/users/:id/claimed`
+* `GET /api/users/:id/buddies/:id`
+* `DELETE /api/users/:id/buddies/:id`
+* `POST /api/users/:id/buddies/:id`
+* `GET /api/users/:id`
+* `GET /api/rounds/:id/comments`
+* `PATCH /api/rounds/:id/comments`
+* `DELETE /api/rounds/:id/comments`
 
-* `GET /api/session/user`
-* `GET /api/user/buddies`
+***
+
+## `/users/round`
+
+### Round Send Form 
+
+### API Routes Used
+* `POST /api/rounds`
+
+***
+
+## `/users/:id/round`
+
+### Round Redeem Form
+
+### API Routes Used
+* `GET /api/rounds/users/:id`
+* `PATCH /api/rounds/:id`
+* `GET /api/users/:id`
+
+***
+
+## `/sites/:siteId`
+
+### Site Page
+
+### API Routes Used
+* `GET /api/sites/:id/owners`
 * `GET /api/sites/:id`
-* `GET /api/sites/:id/rounds`
-* `GET /api/sites/:id/comments`
-* `GET /api/sites/:id/menus`
-* `GET /api/sites/:id/users/:id`
-* `GET /api/users/:id/rounds/:id`
-* `GET /api/users/:id/sites/:id/like`
-* `GET /api/round/:id/comments/`
+* `GET /api/rounds/sites/:id`
+* `GET /api/rounds/rounditems/:id
+* `GET /api/users/:id`
+* `GET /api/rounds/:id/comments`
+* `PATCH /api/rounds/:id/comments`
+* `DELETE /api/rounds/:id/comments`
 
-## `/round/create`
+***
 
-Authentication required to access
+## `/sites/:siteId/menu`
 
-Navigation bar, round form
-
-### API Routes Used
-
-* `POST /api/users/:id/rounds`
-
-## `/sites/:id/create`
-
-Authentication required to access
-
-Navigation bar, menu form
+### Site Menu Page
 
 ### API Routes Used
+* `GET /api/sites/:id/items`
+* `DELETE /api/sites/:id/items/:id`
+* `POST /api/sites/:id/items`
+* `GET /api/sites/:id`
 
-* `POST /api/sites/:id/menu`
-* `PUT /api/sites/:id/menu`
-* `DELETE /api/sites/:id/menu`
+***
+
+## `/search`
+
+### Search Page
+
+### API Routes Used
+* `GET /api/users/:id/buddies`
+* `GET /api/users/:query`
+* `DELETE /api/users/:id/buddies/:id`
+* `POST /api/users/:id/buddies/:id`
+
+***
+
+## `*`
+
+### 404 Not Found page
