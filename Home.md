@@ -26,4 +26,4 @@ API routes that return JSON and that will be used by the frontend routes for acc
 
 Routes that return an HTML page that the user can interact with
 
-![Demo](Next-Round-Demo.gif)
+![Demo](https://github.com/percist/next-round/blob/master/Next-Round-Demo.gif)
