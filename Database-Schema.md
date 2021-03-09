@@ -169,4 +169,4 @@
 -Sequelize `hasOne` `Users` association
 -Sequelize `hasOne` `Sites` association
 
-![image]
+![image](https://github.com/percist/next-round/blob/master/Next-Round-DB.png)
