@@ -26,10 +26,12 @@
 
 ### Business Owner Profile
 - Business Owners will see a feed of posts of Rounds from their business and a menu
-- Business Owners will be able to CRUD Menu
+- Business Owners will be able to CRUD Menu items
+- Drag and Drop reorder menu items
 
 ### Search for a Business
-- Search functionality for users and businesses
+- Search functionality for users, items, and businesses
+- Filter by type of search result
 
 ### Buddies
 - Users can follow-unfollow buddies
