@@ -65,6 +65,7 @@
 | `name`            | varchar(256)| not null               |
 | `description`     | varchar(2000)|                        |
 | `price`         | integer     | |
+| `order`          | integer| not null|
 | `imgUrl`         | varchar(1000)  |      |
 | `createdAt`       | datetime    | not null                  |
 | `updatedAt`       | datetime    | not null                  |
