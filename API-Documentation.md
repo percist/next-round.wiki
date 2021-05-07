@@ -21,6 +21,7 @@
 * `GET /api/users/:id`
 * `GET /api/rounds/:id/comments`
 * `GET /api/users/:id/buddies`
+* `POST /api/sites`
 
 ***
 
@@ -82,10 +83,12 @@
 ### Site Menu Page
 
 ### API Routes Used
-* `GET /api/sites/:id/items`
-* `DELETE /api/sites/:id/items/:id`
-* `POST /api/sites/:id/items`
 * `GET /api/sites/:id`
+* `GET /api/sites/:id/items`
+* `POST /api/sites/:id/items`
+* `PATCH /api/sites/:id/items`
+* `DELETE /api/sites/:id/items/:id`
+* `PATCH /api/sites/:id/items/:id`
 
 ***
 
